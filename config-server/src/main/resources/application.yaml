@@ -1,0 +1,15 @@
+server:
+  port: 8888
+
+spring:
+  application:
+    name: config-server
+
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/Lancia205/session08-config-repo.git
+          default-label: main
+          search-paths: Microservice/Session08/config-repo
+          clone-on-start: true
